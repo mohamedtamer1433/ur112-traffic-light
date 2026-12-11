@@ -9,6 +9,16 @@ a road crossing.
 Status: the program is written and the wiring is designed. The circuit has not been
 assembled or run yet, because the board and the parts are not available.
 
+Repository: https://github.com/mohamedtamer1433/ur112-traffic-light
+
+## Files in this repository
+
+| File | What it is |
+|------|------------|
+| `traffic_light.ino` | The Arduino program (the sketch) |
+| `README.md` | This description |
+| `circuit-diagram.png` | Drawing of the wiring |
+
 Author: Mohamed Tamer Saeed Husanin - ID 26030368 - Group 15
 Innovation University, Faculty of Computers and Information Technology, 10th of Ramadan
 
